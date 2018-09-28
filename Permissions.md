@@ -14,25 +14,25 @@
 * `dessentials.jail` - Allows you to jail a player
 
 ## Economy Permissions
-* `dessentials.setworth`
-* `dessentials.worth`
-* `dessentials.bal`
-* `dessentials.pay`
-* `dessentials.eco`
+* `dessentials.setworth` - Allows you to set an item's worth
+* `dessentials.worth` - Allows you to get an item's worth
+* `dessentials.bal` - Allows you to view your balance
+* `dessentials.pay` - Allows you to pay a player
+* `dessentials.eco` - Allows you to manage economy
 
 ## Teleport Permissions
-* `dessentials.setwarp`
-* `dessentials.warp`
-* `dessentials.delwarp`
-* `dessentials.tpa`
-* `dessentials.tpaccept`
-* `dessentials.sethome`
-* `dessentials.home`
-* `dessentials.setspawn`
-* `dessentials.delspawn`
-* `dessentials.tp`
-* `dessentials.tphere`
-* `dessentials.near`
+* `dessentials.setwarp` - Allows you to set a new warp
+* `dessentials.warp` - Allows you to use a specified warp
+* `dessentials.delwarp` - Allows you to delete an existing warp
+* `dessentials.tpa` - Allows you to request a teleport to another player
+* `dessentials.tpaccept` - Allows you to accept a teleport request
+* `dessentials.sethome` - Allows you to set a home
+* `dessentials.home` - Allows you to teleport to your home
+* `dessentials.setspawn` - Allows you to set a spawn
+* `dessentials.delspawn` - Allows you to delete a spawn
+* `dessentials.tp` - Allows you to teleport
+* `dessentials.tphere` - Allows you to teleport a player to you
+* `dessentials.near` - Allows you to see who is near you
 
 ## Fun Permissions
 * `dessentials.explode`
@@ -46,7 +46,7 @@
 * `dessentials.ridezombie`
 * `dessentials.ridespider`
 * `dessentials.rideeman`
-* `dessentials.motd`
+* `dessentials.motd` - Allows you to change the server MOTD
 * `dessentials.antioch`
 * `dessentials.fakeop`
 * `dessentials.fakedeop`
@@ -147,4 +147,3 @@
 * `dessentials.sign.create.balance`
 * `dessentials.sign.create.feed`
 * `dessentials.sign.create.heal`
-
