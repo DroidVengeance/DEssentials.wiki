@@ -13,14 +13,14 @@
 * `dessentials.setjail`
 * `dessentials.jail`
 
-**Economy Permissions**
+## Economy Permissions
 * `dessentials.setworth`
 * `dessentials.worth`
 * `dessentials.bal`
 * `dessentials.pay`
 * `dessentials.eco`
 
-**Teleport Permissions**
+## Teleport Permissions
 * `dessentials.setwarp`
 * `dessentials.warp`
 * `dessentials.delwarp`
@@ -34,7 +34,7 @@
 * `dessentials.tphere`
 * `dessentials.near`
 
-**Fun Permissions**
+## Fun Permissions
 * `dessentials.explode`
 * `dessentials.ridepig`
 * `dessentials.ridecow`
@@ -68,13 +68,13 @@
 * `dessentials.playerspeed`
 * `dessentials.god`
 
-**Kit Permissions**
+## Kit Permissions
 * `dessentials.kit`
 * `dessentials.kits`
 * `dessentials.createkit`
 * `dessentials.delkit`
 
-**Utilities Permissions**
+## Utilities Permissions
 * `dessentials.unlimited`
 * `dessentials.exp`
 * `dessentials.report`
@@ -106,23 +106,23 @@
 * `dessentials.heal`
 * `dessentials.broadcast`
 
-**Protect/AntiBuild Permissions**
+## Protect/AntiBuild Permissions
 * `dessentials.antibuild`
 
-**Item & GUI Permissions**
+## Item & GUI Permissions
 * `dessentials.name`
 * `dessentials.lore`
 * `dessentials.enderchest`
 * `dessentials.workbench`
 * `dessentials.anvil`
 
-**Chat Permissions**
+## Chat Permissions
 * `dessentials.me`
 * `dessentials.clearchat`
 * `dessentials.allow.spam`
 * `dessentials.colorchat`
 
-**Sign Permissions**
+## Sign Permissions
 * `dessentials.sign.create`
 * `dessentials.sign.use`
 * `dessentials.reload`
