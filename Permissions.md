@@ -1,15 +1,15 @@
 **Punishment Permissions**
-`dessentials.mute`
-`dessentials.unmute`
-`dessentials.ban`
-`dessentials.banip`
-`dessentials.unban`
-`dessentials.tempban`
-`dessentials.kick`
-`dessentials.baninfo`
-`dessentials.unbanip`
-`dessentials.ignore`
-`dessentials.helpop`
+* `dessentials.mute`
+* `dessentials.unmute`
+* `dessentials.ban`
+* `dessentials.banip`
+* `dessentials.unban`
+* `dessentials.tempban`
+* `dessentials.kick`
+* `dessentials.baninfo`
+* `dessentials.unbanip`
+* `dessentials.ignore`
+* `dessentials.helpop`
 **Economy Permissions**
 `dessentials.setworth`
 `dessentials.worth`
