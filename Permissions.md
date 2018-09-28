@@ -9,7 +9,7 @@
 * `dessentials.baninfo`
 * `dessentials.unbanip`
 * `dessentials.ignore`
-* `dessentials.helpop`<br>
+* `dessentials.helpop`
 **Economy Permissions**<br>
 * `dessentials.setworth`
 * `dessentials.worth`
