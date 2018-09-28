@@ -1,4 +1,4 @@
-**Punishment Permissions**
+## Punishment Permissions
 * `dessentials.mute`
 * `dessentials.unmute`
 * `dessentials.ban`
