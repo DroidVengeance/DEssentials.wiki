@@ -1,17 +1,17 @@
 ## Punishment Permissions
-* `dessentials.mute`
-* `dessentials.unmute`
-* `dessentials.ban`
-* `dessentials.banip`
-* `dessentials.unban`
-* `dessentials.tempban`
-* `dessentials.kick`
-* `dessentials.baninfo`
-* `dessentials.unbanip`
-* `dessentials.ignore`
-* `dessentials.helpop`
-* `dessentials.setjail`
-* `dessentials.jail`
+* `dessentials.mute` - Allows you to mute a player
+* `dessentials.unmute` - Allows you to unmute a player
+* `dessentials.ban` - Allows you to ban a player
+* `dessentials.unban` - Allows you to unban a player
+* `dessentials.banip` - Allows you to ban a player's IP
+* `dessentials.unbanip` - Allows you to unban an IP
+* `dessentials.tempban` - Allows you to temp ban a player
+* `dessentials.kick` - Allows you to kick a player
+* `dessentials.baninfo` - Allows you to view ban information on a player
+* `dessentials.ignore` - Allows you to ignore a player
+* `dessentials.helpop` - Allows you to use and receive /helpop
+* `dessentials.setjail` - Allows you to set a jail
+* `dessentials.jail` - Allows you to jail a player
 
 ## Economy Permissions
 * `dessentials.setworth`
@@ -147,5 +147,4 @@
 * `dessentials.sign.create.balance`
 * `dessentials.sign.create.feed`
 * `dessentials.sign.create.heal`
-
 
