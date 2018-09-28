@@ -9,13 +9,13 @@
 * `dessentials.baninfo`
 * `dessentials.unbanip`
 * `dessentials.ignore`
-* `dessentials.helpop`
-**Economy Permissions**
-`dessentials.setworth`
-`dessentials.worth`
-`dessentials.bal`
-`dessentials.pay`
-`dessentials.eco`
+* `dessentials.helpop`<br>
+**Economy Permissions**<br>
+* `dessentials.setworth`
+* `dessentials.worth`
+* `dessentials.bal`
+* `dessentials.pay`
+* `dessentials.eco`
 **Teleport Permissions**
 `dessentials.setwarp`
 `dessentials.warp`
